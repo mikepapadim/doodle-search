@@ -29,7 +29,7 @@ jbang doodles
 Then open http://localhost:8086. The first start downloads 800 MB of doodles to `~/.cache/doodle-search`; if it is interrupted,
 the next start continues. TornadoVM and everything else comes from Maven Central; there is no SDK to install.
 
-You need Linux x86-64, an NVIDIA GPU with 2 GB of free memory and its driver, and the CUDA toolkit 12.6 or newer. JBang
+You need Linux x86-64, an NVIDIA GPU with 2 GB of free memory and its driver, and the CUDA toolkit 12.6 or newer; or a Mac with Apple silicon, tested on an M4 Pro. JBang
 fetches JDK 25 if you do not have it.
 
 | Setting | Default | |
